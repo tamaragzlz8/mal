@@ -17,15 +17,15 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Juegoteca.Biblioteca\Juegoteca.Biblioteca.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 
   <ItemGroup>
     <Folder Include="Datos\" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\Juegoteca.Biblioteca\Juegoteca.Biblioteca.csproj" />
   </ItemGroup>
 
 </Project>

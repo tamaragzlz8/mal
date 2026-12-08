@@ -1,6 +1,7 @@
 # Sistema de Gestión de Videojuegos
 
-Correciones del examen 2
+Proyecto desarrollado de forma distribuida en GitHub con C#, .NET 8 y xUnit.
+Correcciones del segundo examen TP
 
 ## Integrantes
 | Nombre completo | Usuario de GitHub |
