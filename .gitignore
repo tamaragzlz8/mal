@@ -1,0 +1,20 @@
+## Ignorar carpetas de compilación y caché de .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Resultados de pruebas y cobertura
+[Tt]est[Rr]esults*/
+[Bb]enchmark[Dd]ot[Nn]et*[Rr]esults*/
+*.coverage
+*.coveragexml
+
+## Archivos temporales y del sistema operativo
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
